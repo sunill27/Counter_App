@@ -1,0 +1,6 @@
+{
+  "name": "Index 100 — Numbered Notes & List Builder",
+  "description": "Add any number from 1 to 100 whenever you need and write whatever you want alongside it.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
